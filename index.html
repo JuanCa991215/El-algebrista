@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="widht=device-width, initial-scale=1.0" />
+    <title>El Algebrista</title>
+    <link rel="icon" type="image/png" href="images/image-logo.png">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+</head>
+
+<body>
+    <header>
+        <h1>El Algebrista</h1>
+    </header>
+    <nav id="navbar">
+        <header class="header-nav">Teorías</header>
+        <ul>
+            <li class="options"><a href="#Semigrupos" class="nav-link">Semigrupos</a></li>
+            <li class="options"><a href="#Grupos" class="nav-link">Grupos</a></li>
+            <li class="options"><a href="#Anillos" class="nav-link">Anillos</a></li>
+            <li class="options"><a href="#Módulos" class="nav-link">Módulos</a></li>
+            <li class="options"><a href="#Algebras" class="nav-link">Álgebras</a></li>
+            <li class="options"><a href="#Categorías" class="nav-link">Categorías</a></li>
+        </ul>
+    </nav>
+    <main id="main-doc" class="container">
+        <section class="main-section" id="Semigrupos">
+            <header>
+                <h2>Semigrupos</h2>
+            </header>
+            <div class="container-def">
+                <p><span class="definition">Definición:</span> Un conjunto no vacío \( S \) es denominado un
+                    <strong>semigrupo</strong> si en \(S\) esta definida una operación binaria, que indicaremos por
+                    "\(\cdot\)" respectivamente, tal que, se verifican las siguientes propiedades:
+                </p>
+                <ol>
+                    <li> Para todo \( a,b \in S \) tenemos que \(a \cdot b \in S,\)</li>
+                    <li>Para todo \( a,b,c \in S \) tenemos que \( a \cdot (b \cdot c) = (a \cdot b) \cdot c. \)</li>
+                </ol>
+                <p><span class="definition">Observación:</span> Si además para todo \( a,b \in S \) se tiene que \( a
+                    \cdot b = b\cdot a \), entonces se denomina <strong>semigrupo abeliano</strong>.</p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo:</span> El conjunto de los números naturales \( \mathbb{N} \) con la
+                    multiplicación usual, define un semigrupo, en particualar un semigrupo abeliano.</p>
+            </div>
+            <div class="container-def">
+                <p><span class="definition">Definición:</span> Un semigrupo \( S \) el cual posee un elemento \(e\) tal
+                    que para todo \(a \in S \) se tiene que:</p>
+                \[ a \cdot e = a = e \cdot a \]
+                <p>es denominado un <strong>monoide</strong>.</p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo:</span> El conjunto \(M_n(\mathbb{R})\) de las matrices cuadradas de
+                    tamaño \(n \times n\) con entradas en el cuerpo de los números reales \(\mathbb{R}\), define un
+                    monoide, donde el elemento identidad es la matriz identidad \(I_n\).</p>
+            </div>
+            <div class="container-def">
+                <p><span class="definition">Definición: </span>Un subconjunto no vacío \( T \) de un semigrupo \( S \)
+                    es denominado un <strong>subsemigrupo</strong>, si \( T \) es un semigrupo con la operación
+                    de \( S \).</p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo: </span>El conjunto \( P = \{ 2n \mid n \in \mathbb{N} \} \) de los
+                    números pares es un subsemigrupo de \( \langle \mathbb{N}, + \rangle \). Note que no es necesario
+                    que un subsemigrupo contenga el elemento neutro, pues en nuestro caso particular, el número \( 1 \)
+                    no esta en el conjunto \( P \).</p>
+            </div>
+            <div class="container-def">
+                <p><span class="definition">Definición: </span>Sea \( I \) un subconjunto no vacío de un semigrupo \( S
+                    \), decimos que \( I \) es un <strong>ideal izquierdo</strong>, si para todo \( a \in I \) y \( s
+                    \in S \) se tiene que \( sa
+                    \in I \). Si para todo \( a \in I \) y \( s \in S \) se tiene que \( as \in I \) entonces \( I \) es
+                    un <strong>ideal derecho</strong>.
+                </p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo: </span>Sea \( \mathbb{Z} \) el semigrupo de los números enteros con
+                    la opeeración multiplicación y
+                    considere \( I = \langle n \rangle = \{ nm \mid m \in \mathbb{Z} \} \) es un ideal en
+                    \(\mathbb{Z}\), para todo \( n \in \mathbb{Z}\). Note que no mencionamos si es un ideal por
+                    izquierda o por derecha, ya que este semigrupo es abeliano.</p>
+            </div>
+        </section>
+        <section class="main-section" id="Grupos">
+            <header>
+                <h2>Grupos</h2>
+            </header>
+            <div class="container-def">
+                <p><span class="definition">Definición:</span> Un conjunto no vacío \(G\) es denominado un
+                    <strong>grupo</strong> si en \(G\) esta definida una operación binaria, que indicaremos por
+                    "\(\cdot\)" respectivamente, tal que, se cumplen las siguentes condiciones:
+                </p>
+                <ol>
+                    <li>\( \langle G, \cdot \rangle \) es un monoide con elemento identidad \(e \in G\),</li>
+                    <li>Para todo \( a \in G\) existe \( a^{-1} \in G \) tal que:
+                        \[ a \cdot a^{-1} = e = a^{-1} \cdot a\]
+                    </li>
+                </ol>
+                <p><span class="definition">Observación:</span> Si además para todo \( a,b \in G \) se tiene que \( a
+                    \cdot b = b\cdot a
+                    \), entonces se denomina <strong>grupo abeliano</strong>.</p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo:</span> El conjunto de los números enteros \( \mathbb{Z} \) con la
+                    suma usual, define un grupo, en especial un grupo abeliano, pero este mismo conjunto con la
+                    multiplicación usual, solo define un monoide.</p>
+            </div>
+            <div class="container-def">
+                <p><span class="definition">Definición: </span>Sea \( G \) un grupo, entonces el \( |G| \) es denominado
+                    el <strong>orden</strong> del grupo. Si \( |G| = n \) para algún \(n \in \mathbb{N}\), decimos que
+                    el
+                    orden del grupo es <strong>finito</strong>, de lo contrario diremos que \( G \) tiene orden
+                    <strong>infinito</strong>.</p>
+            </div>
+        </section>
+        <section class="main-section" id="Anillos">
+            <header>
+                <h2>Anillos</h2>
+            </header>
+            <div class="container-def">
+                <p><span class="definition">Definición:</span> Un conjunto no vacío \(R\) es denominado un
+                    <strong>anillo</strong> si en \(R\) estan definidas dos operaciones, que indicaremos por "\(+\)" y
+                    "\(\cdot \)" respectivamente, tales que, se verifican las siguientes condiciones:
+                </p>
+                <ol>
+                    <li>\( \langle R,+ \rangle \) es un grupo abeliano,</li>
+                    <li>\( \langle R,\cdot \rangle \) es un semigrupo,</li>
+                    <li> Para todo \(a,b,c \in R \)
+                        \[a \cdot (b+c)= a\cdot b + a \cdot c \quad \text{y} \quad (b+c)\cdot a = b\cdot a + c\cdot a.
+                        \]
+                    </li>
+                </ol>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo:</span> Sea \( X \) un conjunto. El conjunto\(\mathcal{P}(X)\) de
+                    todos los subconjuntos de \(X\) define un anillo, con las operaciones union "\(\cup\)" e
+                    intersección "\(\cap\)".</p>
+            </div>
+            <div class="container-def">
+                <p><span class="definition">Definición:</span> Un anillo \( \langle R,+,\cdot \rangle \) se dice
+                    <strong>conmutativo</strong> si se cumple el siguiente axioma:
+                </p>
+                <ol>
+                    <li>Para todo \(a,b \in R\) se tiene que \( a \cdot b = b \cdot a \). </li>
+                </ol>
+            </div>
+            <div class="container-eje">
+                <p><strong class="definition">Ejemplo: </strong>Considere el conjunto de los números enteros
+                    \(\mathbb{Z}\) y sea \( i=\sqrt{-1} \). El conjunto \( \mathbb{Z}[i]=\{ a+bi \mid a,b \in
+                    \mathbb{Z}\} \) de los <strong>enteros gaussianos</strong>, define un anillo conmutativo con la suma
+                    y multiplicación usual de números complejos. </p>
+            </div>
+            <div class="container-def">
+                <p><span class="definition">Definición:</span> Un anillo \( \langle R,+,\cdot \rangle \) se dice con
+                    <strong>identidad</strong> si se verifica:
+                </p>
+                <ol>
+                    <li>Existe un elemento \( 1_R \in R \) tal que para todo \(a \in R\):
+                        \[ a \cdot 1_R = a =1_R \cdot a. \]
+                    </li>
+                </ol>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo: </span>Sea \(R\) un anillo con identidad, sea \( R[x]\) el conjunto
+                    de los polinomios con entradas en el anillo \(R\) con las operaciones definidas así: </p>
+                \[ (p+q)(x)=p(x)+q(x) \quad \text{y} \quad (pq)(x)=p(x)q(x) \]
+                <p>donde \( p(x)=1_R \) es la identidad del anillo \(R[x]\). Por lo tanto es un anillo con identidad.
+                </p>
+            </div>
+            <div class="container-def">
+                <p><span class="definition">Definición:</span> Un anillo \( D \) es denominado un <strong>dominio de
+                        integridad</strong> si este es un anillo conmutativo, con identidad, el cual carece de divisores
+                    de cero; es decir, dados \( a,b \in D\) tales que \( ab = 0 \) tenemos que \(a=0\) o \(b=0\).
+                </p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo:</span> Sea \( R \) un anillo con identidad y considere \(M_2(R)\)
+                    el anillo de
+                    las matrices cuadradas de tamaño \(2 \times 2\) con entradas en el anillo \(R\). Note que para
+                </p>
+                \[ A = \begin{bmatrix}
+                1_R & 0 \\
+                0 & 0
+                \end{bmatrix} \quad \text{y} \quad B = \begin{bmatrix}
+                0 & 0 \\
+                0 & 1_R
+                \end{bmatrix} \]
+                <p>Se tiene que</p>
+                \[ AB= \begin{bmatrix}
+                0 & 0 \\
+                0 & 0
+                \end{bmatrix} \]
+                <p>Lo que implica que \(M_2(R)\) es un anillo con divisores de cero y por lo tanto NO es un dominio de
+                    integridad.</p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo:</span> Sea \(p\) un número primo, el anillo \(\mathbb{Z}_p \) de
+                    los enteros módulo \(p\) es un dominio de integridad.
+                </p>
+            </div>
+        </section>
+        <section class="main-section" id="Módulos">
+            <header>
+                <h2>Módulos</h2>
+            </header>
+            <div class="container-def">
+                <p><span class="definition">Definición: </span>Sea \( R \) un anillo con identidad. Se dice que un
+                    conjunto no vacío \(M\) es un <strong>módulo a izquierda</strong> sobre \(R\) (o un
+                    <strong>\(R-\)módulo a izquierda</strong>) si \(M\) es un grupo abeliano con relación a una
+                    operación, que indicaremos por \(+\), y esta definida una ley de composición externa que a cada par
+                    ordenado \( ( \alpha, m ) \in R \times M \) asocia un elemento \( \alpha m \in M \) y tal que, para
+                    todos \( \alpha, \beta \in R \) y todos \( m,n \in M \), se verifica:
+                </p>
+                <ol>
+                    <li>\( \alpha (\beta m) = (\alpha \beta)m \)</li>
+                    <li>\( \alpha (m + n) = \alpha m + \alpha n \)</li>
+                    <li>\( (\alpha + \beta)m = \alpha m + \beta m \)</li>
+                    <li>\( 1_R \cdot m = m \)</li>
+                </ol>
+                <p><span class="definition">Observación: </span>De forma análoga se puede definir la noción de
+                    <strong>\(R-\)módulo a derecha</strong>, considerando la multiplicación a derecha por elementos del
+                    anillo.
+                </p>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo: </span>Sea \( V \) un espacio vectorial sobre un cuerpo \(
+                    \mathbb{F} \) y \( T:V \rightarrow V \) una transformación lineal. Dado un polinomio \( f \in
+                    \mathbb{F}[x] \) de la forma \( f=a_0+a_1 x + \cdots + a_n x^n \) indicaremos por \( f(T) \) la
+                    transformación lineal \( f(T)=a_0I + a_1 T + \cdots + a_n T^n \) (donde \( I \) indica la función
+                    identidad de \( V \) en \( V \) y \( T^m = T^{m-1} \circ T \) con \( T^1=T \) y \( T^0=I \)). Se
+                    puede introducir en \( V \) una estructura de \( \mathbb{F}[x]- \)módulo, conservando la suma de \(
+                    V \) asociando a cada par ordenado \( (f,v) \in \mathbb{F}[x] \times V \) el elemento \( (f(T))(v)
+                    =f(T(v)) = a_0I(v) + a_1 T(v) + \cdots + a_nT^n(v) \in V \).</p>
+            </div>
+        </section>
+        <section class="main-section" id="Algebras">
+            <header>
+                <h2>Álgebras</h2>
+            </header>
+            <div class="container-def">
+                <p><span class="definition">Definición: </span>Un álgebra asociativa \( A \) sobre un cuerpo \(
+                    \mathbb{F} \) o una <strong>\( \mathbb{F} \)-álgebra</strong>, es un conjunto no vacío \( A \),
+                    junto con tres
+                    operaciones, llamadas <strong>adición</strong> denotado por \( + \), una
+                    <strong>multiplicación</strong> denotada por juxtaposición y una <strong>multiplicación por
+                        escalar</strong> también denotada por juxtaposición, para las cuales, se siguen las siguientes
+                    propiedades:
+                </p>
+                <ol>
+                    <li>\( A \) es un espacio vectorial sobre \( \mathbb{F} \) bajo adición y multiplicación por
+                        escalar.</li>
+                    <li>\( A \) es un anillo con identidad bajo adición y multiplicación.</li>
+                    <li>Si \( r \in \mathbb{F} \) y \( a,b \in A \), entonces \[ r(ab)=(ra)b=a(rb) \]</li>
+                </ol>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo: </span>Sea \( V \) un espacio vectorial de dimensión finita sobre
+                    un cuerpo \( \mathbb{F} \) el conjunto de los endomorfismos \( L_{\mathbb{F}}(V) \) es un álgebra,
+                    donde la multiplicación esta dada por la composición usual de funciones.</p>
+            </div>
+        </section>
+        <section class="main-section" id="Categorías">
+            <header>
+                <h2>Categorías</h2>
+            </header>
+            <div class="container-def">
+                <p><span class="definition">Definición: </span>Una categoría \( \mathcal{C} \) consiste de los
+                    siguientes componentes: </p>
+                <ol>
+                    <li> Una <strong>clase</strong> \(ob(\mathcal{C})\). Los elementos de \(ob(\mathcal{C})\) son
+                        <strong>objetos</strong> de \( \mathcal{C} \). (Las clases son una generalización de los
+                        conjuntos), que permiten por ejemplo, la definición de la clase de todos los conjuntos.
+                    </li>
+                    <li>Un conjunto \( Mor_{\mathcal{C}}(X,Y) \) para cada elección de objetos \( X,Y \in
+                        ob(\mathcal{C}) \); elementos de \( Mor_{\mathcal{C}}(X,Y) \) son llamados
+                        <strong>morfismos</strong> de \(X\) en \(Y\). (Suponemos implicitamente que los conjuntos de
+                        morfismos entre diferentes pares de objetos son disjuntos).
+                    </li>
+                    <li>Para todos los objetos \( X,Y,Z \in ob(\mathcal{C}) \) una composición \( \circ:
+                        Mor_{\mathcal{C}}(Y,Z) \times Mor_{\mathcal{C}}(X,Y) \rightarrow Mor_{\mathcal{C}}(X,Z) \) dada
+                        por \( (g,f) \longmapsto g \circ f \) de morfismos. Estos datos deben cumplir las siguientes
+                        condiciones:
+                        <ol>
+                            <li>Para cada objeto \(X\) en \( \mathcal{C} \) existe un morfismo \(id_X \in
+                                Mor_{\mathcal{C}}(X,X) \) con la siguiente propiedad: Para todo \(Y \in
+                                ob(\mathcal{C})\) y todo \( f \in Mor_{\mathcal{C}}(X,Y) \) y \( g \in
+                                Mor_{\mathcal{C}}(Y,X) \) tenemos que:
+                                \[ f \circ id_X = f \quad \text{y} \quad id_X \circ g = g \]
+                                (El morfismo \( id_X \) es unicamente determinado por esta propiedad; esto es el
+                                morfismo identidad de \(X\) en \(\mathcal{C}\) ).
+                            </li>
+                            <li>La composición de morfismos es asociativa, es decir, para todo \(W,X,Y,Z \in
+                                ob(\mathcal{C})\) y todo \( f \in Mor_{\mathcal{C}}(W,X) \), \( g \in
+                                Mor_{\mathcal{C}}(X,Y) \) y \( h \in Mor_{\mathcal{C}}(Y,Z) \) tenemos
+                                \[ h \circ (g \circ f) = (h \circ g) \circ f. \]
+                            </li>
+                        </ol>
+                    </li>
+                </ol>
+            </div>
+            <div class="container-eje">
+                <p><span class="definition">Ejemplo: </span>Los siguientes son ejemplos de categorías</p>
+                <ul>
+                    <li><strong>Set</strong>, la categoría de los conjuntos, donde los objetos son conjuntos y los
+                        morfismos son funciones.</li>
+                    <li><strong>Top</strong>, la categoría de los espacios topológicos, donde los espacios topológicos
+                        son los objetos y los morfismos son las funciones continuas</li>
+                    <li><strong>Gr</strong>, la categoría de los grupos donde los objetos son los grupos y los morfismos
+                        son los homomorfismos.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</body>
+<footer>
+    <div class="footer-container">
+        <div class="social-links">
+            <a href="https://www.instagram.com/el_algebrista?igsh=MTNvNjQ1amc4MnJpNQ==" target="_blank">
+                <i class="bx bxl-instagram-alt"></i>
+            </a>
+            <a href="https://youtube.com/@elalgebrista?si=CjxmjCgDI7hFFQY_" target="_blank">
+                <i class='bx bxl-youtube'></i>
+            </a>
+            <a href="mailto:elalgebrista73@gmail.com" target="_blank">
+                <i class='bx bxl-gmail'></i>
+            </a>
+        </div>
+        <div class="footer-text">
+            <p>EL ALGEBRISTA</p>
+        </div>
+    </div>
+</footer>
+
+</html>
